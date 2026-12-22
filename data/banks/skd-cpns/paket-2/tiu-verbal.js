@@ -1,0 +1,426 @@
+/**
+ * Paket 2 — TIU Bagian 1: Kemampuan Verbal (12 Soal, Pra-Acak No. 31–42)
+ * Prediksi HOTS SKD 2026 (KepmenPANRB No. 674 Tahun 2026):
+ * Subtopik: Penalaran Induktif (4 HOTS: Generalisasi Lintas Daerah, Kausalitas Hipotesis, Analogi Sistem, Prediksi Probabilistik),
+ *           Silogisme (4: Ekuivalensi, Negasi Kuantor, 3-Premis, Tidak Dapat Disimpulkan),
+ *           Penalaran Analitis (4: Lantai, Meja Bundar, Presentasi, Rute).
+ */
+
+export const TIU_VERBAL_QUESTIONS = [
+  {
+    question_no: 31,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'mudah',
+    stem: 'Hasil evaluasi tata kelola keuangan pada empat pemerintah kabupaten selama dua tahun berturut-turut memperlihatkan kondisi berikut:\n- Kabupaten K dan L yang membuka dasbor realisasi anggaran daring hingga level kelurahan mengalami penurunan temuan administratif pemeriksa sebesar 40% serta lonjakan indeks kepercayaan publik.\n- Kabupaten M dan N yang menerapkan dasbor keterbukaan anggaran serupa juga mencatat penurunan kesalahan pelaporan sebesar 38% dan peningkatan partisipasi warga dalam musyawarah desa.\n\nSimpulan generalisasi induktif yang paling tepat berdasarkan data tersebut adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Kabupaten lain di luar keempat daerah tersebut pasti melakukan penyimpangan keuangan karena belum memakai aplikasi daring.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Seluruh pemeriksaan keuangan negara tidak lagi memerlukan tim auditor apabila dasbor anggaran sudah dipublikasikan daring.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Peningkatan partisipasi warga dalam musyawarah desa hanya dipengaruhi oleh warna tampilan antarmuka situs web kabupaten.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Penerapan keterbukaan anggaran berbasis dasbor publik cenderung mendorong penguatan akuntabilitas serta mengurangi potensi kesalahan administratif pada pemerintah daerah sejenis.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'E',
+        text: 'Keempat kabupaten tersebut dipastikan memperoleh peringkat terbaik secara nasional dalam seluruh sektor pembangunan infrastruktur.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'D',
+    explanation:
+      'Generalisasi induktif menarik kecenderungan umum yang didukung konsistensi empat pengamatan daerah tanpa mengklaim kepastian mutlak ("seluruh pasti", "tidak perlu auditor") ataupun menggeneralisasi keluar cakupan data (opsi A, B, C, E).',
+  },
+  {
+    question_no: 32,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'sedang',
+    stem: 'Dinas kesehatan melakukan penelusuran lapangan di sebuah sentra perajin alas kaki rumahan setelah muncul keluhan iritasi pernapasan ringan pada pekerja:\n1) Seluruh bengkel di sentra tersebut menggunakan merek bahan perekat pelarut yang identik dengan takaran pemakaian harian yang sama.\n2) Keluhan iritasi pernapasan ternyata muncul hanya pada kelompok bengkel yang menutup rapat jendela serta lubang angin ruangan sejak enam bulan lalu demi pemasangan pendingin udara.\n3) Kelompok bengkel yang tetap mempertahankan ventilasi silang alami dan kipas penyedot udara keluar tidak mencatatkan kasus keluhan yang sama.\n\nHipotesis sebab-akibat induktif yang paling berpeluang benar adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Merek bahan perekat yang digunakan perajin mengalami perubahan komposisi bahan kimia berbahaya pada bulan lalu.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Munculnya gangguan iritasi pernapasan kemungkinan besar dipicu oleh buruknya sirkulasi udara di ruang kerja tertutup yang memerangkap uap bahan pelarut.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'C',
+        text: 'Setiap penggunaan pendingin udara di kantor pemerintahan otomatis menyebabkan iritasi pernapasan bagi seluruh pegawainya.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Seluruh pekerja di kelompok bengkel berventilasi terbuka dipastikan memiliki daya tahan tubuh bawaan yang kebal terhadap segala penyakit.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Pemerintah daerah harus menutup seluruh usaha perajin alas kaki rumahan secara permanen dalam waktu satu minggu.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'B',
+    explanation:
+      'Dengan metode perbedaan (method of difference), faktor bahan perekat sama pada kedua kelompok, sedangkan pembeda tunggal antara kelompok bergejala dan bebas gejala adalah penutupan ventilasi ruangan. Maka hipotesis kausal paling kuat adalah akumulasi uap pelarut akibat buruknya sirkulasi udara (opsi B).',
+  },
+  {
+    question_no: 33,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'sedang',
+    stem: 'Cermati paragraf penalaran berikut:\n"Membangun bendungan irigasi berkapasitas besar di wilayah hilir sungai tanpa menjaga kelestarian tutupan hutan resapan di daerah tangkapan air hulu serupa dengan memasang tandon penampung air raksasa di atap rumah ketika pipa pengisi dari sumber sumur dibiarkan bocor parah; kapasitas tampungnya tampak megah pada rancangan awal, tetapi volume air tetap menyusut drastis saat musim kemarau tiba."\n\nBerdasarkan analogi induktif tersebut, prinsip perencanaan kebijakan yang paling tepat adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Keberhasilan dan keberlanjutan infrastruktur fisik di hilir sangat bergantung pada pemeliharaan ekosistem penyangga di hulu sebagai penopang pasokan fungsi sistem.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'B',
+        text: 'Pembangunan tandon air rumah tangga sebaiknya dihentikan di seluruh kawasan perkotaan karena tidak berdampak pada ketersediaan air bersih.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Konstruksi bendungan irigasi harus selalu menggunakan beton bertulang paling mahal agar debit sungai meningkat otomatis sepanjang tahun.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Pengelolaan hutan resapan di daerah hulu cukup diserahkan kepada warga tanpa perlu pengawasan maupun dukungan infrastruktur dari pemerintah.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Wilayah hilir sungai tidak memerlukan bendungan irigasi sama sekali apabila seluruh penduduk menanam pohon di pekarangan rumah masing-masing.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'A',
+    explanation:
+      'Analogi induktif memetakan hubungan fungsional sistem tangkapan air hulu-bendungan hilir dengan pipa sumber-tandon penampung: infrastruktur penampung tidak akan berfungsi lestari tanpa menjaga sumber pasokan dan integritas hulunya (opsi A).',
+  },
+  {
+    question_no: 34,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'sulit',
+    stem: 'Catatan operasional lintas penyeberangan selat selama empat musim angin barat terakhir memperlihatkan pola berulang: setiap kali kecepatan angin permukaan melampaui 25 knot yang disertai tinggi gelombang di atas 2,5 meter, otoritas kesyahbandaran menunda keberangkatan kapal feri selama 6 hingga 10 jam demi keselamatan pelayaran, yang selalu diikuti antrean kendaraan logistik sepanjang hampir 2 kilometer di area pelabuhan. Prakiraan cuaca maritim resmi memprediksi malam ini kecepatan angin di selat tersebut mencapai 28 knot dengan ketinggian gelombang 2,8 meter.\n\nPerkiraan induktif yang paling rasional berdasarkan pola kejadian tersebut adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Seluruh pelabuhan penyeberangan di Indonesia pasti akan ditutup total selama satu bulan penuh mulai malam ini.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Prakiraan cuaca maritim tidak akan memengaruhi jadwal keberangkatan kapal malam ini karena kendaraan logistik mengangkut bahan pokok.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Otoritas pelabuhan pasti mengganti seluruh armada kapal feri malam ini dengan angkutan udara kargo berskala besar.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Gelombang laut di atas 2,5 meter justru mempercepat waktu tempuh penyeberangan kapal feri antarprovinsi hingga setengahnya.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Otoritas pelabuhan berpeluang besar memberlakukan penundaan sementara keberangkatan kapal malam ini sehingga potensi antrean kendaraan logistik di dermaga perlu segera diantisipasi.',
+        svg: null,
+        score: 5,
+      },
+    ],
+    correct_key: 'E',
+    explanation:
+      'Ambang batas pemicu pada empat periode historis (> 25 knot dan > 2,5 m) terpenuhi oleh prakiraan malam ini (28 knot dan 2,8 m). Penalaran induktif menghasilkan prediksi probabilistik yang terukur dan antisipatif (opsi E), alih-alih klaim ekstrem atau mustahil (A–D).',
+  },
+  {
+    question_no: 35,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sedang',
+    stem: 'Perhatikan pernyataan implikasi berikut:\n"Jika anggaran riset daerah disahkan tepat waktu, maka pembangunan laboratorium uji mutu pangan dimulai awal semester."\n\nPernyataan yang secara logika EKUIVALEN (setara nilai kebenarannya) dengan kalimat di atas adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Jika anggaran riset daerah tidak disahkan tepat waktu, maka pembangunan laboratorium uji mutu pangan tidak dimulai awal semester.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Jika pembangunan laboratorium uji mutu pangan dimulai awal semester, maka anggaran riset daerah disahkan tepat waktu.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Anggaran riset daerah tidak disahkan tepat waktu atau pembangunan laboratorium uji mutu pangan dimulai awal semester.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'D',
+        text: 'Anggaran riset daerah disahkan tepat waktu dan pembangunan laboratorium uji mutu pangan tidak dimulai awal semester.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Pembangunan laboratorium uji mutu pangan tidak dimulai awal semester atau anggaran riset daerah disahkan tepat waktu.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'C',
+    explanation:
+      'Menurut hukum logika proposisional, implikasi (P → Q) ekuivalen dengan disjungsi (¬P ∨ Q), serta dengan kontraposisinya (¬Q → ¬P). Opsi C tepat menyatakan ¬P ∨ Q. Opsi A (invers ¬P → ¬Q), B (konvers Q → P), dan E (¬Q ∨ P) tidak ekuivalen, sedangkan D merupakan negasi implikasi.',
+  },
+  {
+    question_no: 36,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sulit',
+    stem: 'Diketahui pernyataan berkuantor berikut:\n"Semua pegawai bidang pengawasan yang mengikuti diklat investigasi mampu menyusun berita acara pemeriksaan secara mandiri."\n\nIngkaran (negasi) yang paling tepat dari pernyataan tersebut adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Ada pegawai bidang pengawasan yang mengikuti diklat investigasi, tetapi tidak mampu menyusun berita acara pemeriksaan secara mandiri.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'B',
+        text: 'Semua pegawai bidang pengawasan yang mengikuti diklat investigasi tidak mampu menyusun berita acara pemeriksaan secara mandiri.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Semua pegawai bidang pengawasan yang tidak mengikuti diklat investigasi mampu menyusun berita acara pemeriksaan secara mandiri.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Tidak ada satu pun pegawai bidang pengawasan yang mengikuti diklat investigasi maupun mampu menyusun berita acara pemeriksaan.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Jika seorang pegawai bidang pengawasan tidak mengikuti diklat investigasi, maka ia tidak mampu menyusun berita acara pemeriksaan secara mandiri.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'A',
+    explanation:
+      'Pernyataan berbentuk ∀x (P(x) → Q(x)). Negasinya menurut aturan kuantor dan negasi implikasi adalah ∃x (P(x) ∧ ¬Q(x)), yaitu terdapat minimal satu (ada/sebagian) pegawai bidang pengawasan yang mengikuti diklat investigasi, tetapi tidak mampu menyusun berita acara pemeriksaan secara mandiri (opsi A).',
+  },
+  {
+    question_no: 37,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sedang',
+    stem: 'Cermati tiga pernyataan berikut:\n1) Setiap pendaftar beasiswa riset wajib mengunggah surat rekomendasi pimpinan atau memperoleh skor bahasa Inggris di atas 550.\n2) Semua pendaftar yang memperoleh skor bahasa Inggris di atas 550 berhak mengikuti seleksi wawancara luar negeri.\n3) Sinta merupakan pendaftar beasiswa riset yang taat aturan tersebut, tetapi ia dinyatakan tidak berhak mengikuti seleksi wawancara luar negeri.\n\nSimpulan deduktif yang pasti benar mengenai Sinta adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Sinta memperoleh skor bahasa Inggris di atas 550 sekaligus mengunggah surat rekomendasi pimpinan.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Sinta tidak mengunggah surat rekomendasi pimpinan saat mendaftar beasiswa riset.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Semua pendaftar yang mengunggah surat rekomendasi pimpinan berhak mengikuti wawancara luar negeri.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Sinta mengunggah surat rekomendasi pimpinan.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'E',
+        text: 'Sinta bukan pendaftar beasiswa riset karena gagal mengikuti seleksi wawancara luar negeri.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'D',
+    explanation:
+      'Dari Premis 2 (B → W) dan fakta Premis 3 bahwa Sinta tidak berhak mengikuti wawancara luar negeri (¬W), maka berdasarkan Modus Tollens diperoleh ¬B (Sinta tidak memperoleh skor bahasa Inggris di atas 550). Karena Sinta memenuhi Premis 1 (S ∨ B) dan ¬B berlaku, maka wajib S bernilai benar: Sinta mengunggah surat rekomendasi pimpinan.',
+  },
+  {
+    question_no: 38,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sulit',
+    stem: 'Perhatikan dua premis berikut:\n1) Sebagian pegawai unit pelayanan terpadu menguasai bahasa isyarat dasar.\n2) Sebagian orang yang menguasai bahasa isyarat dasar adalah relawan tanggap darurat kota.\n\nSimpulan logis yang sah dari kedua premis tersebut adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Sebagian pegawai unit pelayanan terpadu pasti merangkap menjadi relawan tanggap darurat kota.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Tidak dapat ditarik simpulan yang pasti mengenai keterkaitan antara pegawai unit pelayanan terpadu dan relawan tanggap darurat kota.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'C',
+        text: 'Semua pegawai unit pelayanan terpadu merupakan anggota relawan tanggap darurat kota.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Tidak ada seorang pun pegawai unit pelayanan terpadu yang menjadi relawan tanggap darurat kota.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Sebagian relawan tanggap darurat kota dipastikan tidak menguasai bahasa isyarat dasar.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'B',
+    explanation:
+      'Dalam silogisme kategoris formal, dua premis partikular ("Sebagian... adalah..." dan "Sebagian... adalah...") memiliki term penengah ("menguasai bahasa isyarat dasar") yang tidak terdistribusi, sehingga irisan antara pegawai unit pelayanan terpadu dan relawan tanggap darurat bisa ada maupun kosong sama sekali. Oleh sebab itu, simpulan yang pasti benar adalah tidak dapat ditarik simpulan pasti (opsi B).',
+  },
+  {
+    question_no: 39,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'mudah',
+    stem: 'Lima bidang kerja (Arsip, Hukum, Keuangan, Pengawasan, dan SDM) menempati lima lantai gedung kantor berbeda dari Lantai 1 (terbawah) hingga Lantai 5 (teratas) dengan syarat:\n- Bidang Keuangan berada tepat satu lantai di atas bidang Arsip.\n- Bidang Hukum menempati lantai lebih tinggi daripada Keuangan, tetapi bukan di lantai teratas (Lantai 5).\n- Bidang Arsip tidak menempati Lantai 1.\n- Bidang SDM tidak bersebelahan lantainya dengan bidang Arsip.\n\nBidang kerja yang menempati Lantai 5 adalah ....',
+    media_svg: null,
+    options: [
+      { key: 'A', text: 'Arsip', svg: null, score: 0 },
+      { key: 'B', text: 'Hukum', svg: null, score: 0 },
+      { key: 'C', text: 'Keuangan', svg: null, score: 0 },
+      { key: 'D', text: 'Pengawasan', svg: null, score: 0 },
+      { key: 'E', text: 'SDM', svg: null, score: 5 },
+    ],
+    correct_key: 'E',
+    explanation:
+      'Karena Arsip tidak di Lantai 1, maka Arsip minimal berada di Lantai 2. Karena Keuangan tepat 1 lantai di atas Arsip dan Hukum lebih tinggi dari Keuangan, tetapi tidak di Lantai 5, posisi terendah yang mungkin bagi ketiganya langsung mengunci susunan: Arsip = Lantai 2, Keuangan = Lantai 3, Hukum = Lantai 4. Tersisa Lantai 1 dan Lantai 5 untuk Pengawasan dan SDM. Karena SDM tidak boleh bersebelahan dengan Arsip (Lantai 2), SDM dilarang di Lantai 1 dan wajib di Lantai 5 (Pengawasan = Lantai 1).',
+  },
+  {
+    question_no: 40,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'sedang',
+    stem: 'Enam kepala divisi (Dina, Eko, Fani, Galih, Hana, dan Irfan) duduk mengelilingi meja bundar berkapasitas 6 kursi simetris sambil menghadap ke pusat meja:\n- Dina duduk tepat berhadapan dengan Eko.\n- Fani duduk tepat bersebelahan di sebelah kiri Dina (menurut posisi Dina menghadap pusat meja).\n- Galih duduk tepat bersebelahan di sebelah kiri Eko (menurut posisi Eko menghadap pusat meja).\n- Hana tidak mau duduk bersebelahan dengan Dina.\n\nPeserta rapat yang duduk tepat berhadapan dengan Irfan adalah ....',
+    media_svg: null,
+    options: [
+      { key: 'A', text: 'Dina', svg: null, score: 0 },
+      { key: 'B', text: 'Fani', svg: null, score: 0 },
+      { key: 'C', text: 'Hana', svg: null, score: 5 },
+      { key: 'D', text: 'Galih', svg: null, score: 0 },
+      { key: 'E', text: 'Eko', svg: null, score: 0 },
+    ],
+    correct_key: 'C',
+    explanation:
+      'Misalkan kursi dinomori 0–5 searah jarum jam dan Dina di kursi 0, sehingga Eko yang berhadapan duduk di kursi 3. Menghadap pusat meja, sebelah kiri Dina (0) adalah kursi 1 (Fani), dan sebelah kiri Eko (3) adalah kursi 4 (Galih). Tersisa kursi 2 dan kursi 5 untuk Hana dan Irfan. Karena Hana tidak duduk bersebelahan dengan Dina (0), Hana tidak dapat di kursi 5 dan wajib di kursi 2, sedangkan Irfan di kursi 5. Kursi 5 (Irfan) berhadapan tepat dengan kursi 2 (Hana).',
+  },
+  {
+    question_no: 41,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'sulit',
+    stem: 'Enam tim inovasi pelayanan (Alpha, Beta, Cakra, Delta, Elang, dan Fajar) dijadwalkan tampil berurutan dari urutan ke-1 sampai ke-6 dalam gelar wicara instansi berdasarkan syarat berikut:\n- Tim Beta tampil tepat setelah Tim Alpha.\n- Tim Elang tampil sesudah Tim Cakra, dengan diselingi tepat satu tim di antara keduanya.\n- Tim Delta tampil lebih awal daripada Tim Alpha, tetapi bukan pada urutan pertama.\n- Tim Fajar mendapat giliran tampil paling akhir (urutan ke-6).\n\nTim manakah yang tampil pada urutan pertama?',
+    media_svg: null,
+    options: [
+      { key: 'A', text: 'Tim Cakra', svg: null, score: 5 },
+      { key: 'B', text: 'Tim Alpha', svg: null, score: 0 },
+      { key: 'C', text: 'Tim Delta', svg: null, score: 0 },
+      { key: 'D', text: 'Tim Elang', svg: null, score: 0 },
+      { key: 'E', text: 'Tim Beta', svg: null, score: 0 },
+    ],
+    correct_key: 'A',
+    explanation:
+      'Tim Fajar pasti di urutan ke-6, menyisakan posisi 1–5. Pasangan berjarak dua (Cakra, ..., Elang) di posisi 1–5 hanya dapat menempati (1, 3), (2, 4), atau (3, 5). Jika (Cakra, Elang) = (2, 4), tersisa {1, 3, 5} tanpa pasangan berurutan bagi (Alpha, Beta). Jika (3, 5), tersisa {1, 2, 4}, memaksa (Alpha, Beta) = (1, 2) sehingga Delta harus di posisi 4 (melanggar syarat Delta < Alpha). Jadi wajib (Cakra, Elang) = (1, 3), menyisakan {2, 4, 5} yang terisi tunggal oleh Delta (2) < Alpha (4) lalu Beta (5). Jadi urutan ke-1 adalah Tim Cakra.',
+  },
+  {
+    question_no: 42,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'sedang',
+    stem: 'Seorang penyuluh lapangan harus mengunjungi lima kecamatan berbeda (Kerta, Lembang, Marga, Nirmala, dan Ogan) tepat satu kali masing-masing dalam satu hari perjalanan dari urutan ke-1 sampai ke-5:\n- Marga dikunjungi lebih akhir daripada Kerta, tetapi lebih awal daripada Nirmala.\n- Lembang dikunjungi tepat satu urutan sebelum Kerta.\n- Ogan dikunjungi tepat sesudah Marga dan tepat sebelum Nirmala.\n\nKecamatan yang dikunjungi pada urutan keempat adalah ....',
+    media_svg: null,
+    options: [
+      { key: 'A', text: 'Kerta', svg: null, score: 0 },
+      { key: 'B', text: 'Lembang', svg: null, score: 0 },
+      { key: 'C', text: 'Marga', svg: null, score: 0 },
+      { key: 'D', text: 'Ogan', svg: null, score: 5 },
+      { key: 'E', text: 'Nirmala', svg: null, score: 0 },
+    ],
+    correct_key: 'D',
+    explanation:
+      'Terdapat dua blok urutan berdekatan: blok [Lembang -> Kerta] (2 kecamatan) dan blok [Marga -> Ogan -> Nirmala] (3 kecamatan). Karena Kerta dikunjungi sebelum Marga, blok pertama wajib mendahului blok kedua. Maka urutan perjalanan tunggalnya adalah 1: Lembang, 2: Kerta, 3: Marga, 4: Ogan, 5: Nirmala. Urutan keempat adalah Ogan.',
+  },
+];

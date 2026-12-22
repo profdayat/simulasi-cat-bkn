@@ -1,0 +1,18 @@
+{
+  "name": "simulasi-cat-bkn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simulasi Try Out SKD CPNS berbasis CAT BKN lokal dengan SQLite",
+  "type": "module",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "import": "node --no-warnings scripts/import-package.js",
+    "test": "node --no-warnings scripts/verify.js && node --no-warnings scripts/verify-practice.js",
+    "build:pages": "node --no-warnings scripts/build-pages.js",
+    "test:pages": "node --no-warnings scripts/verify-pages.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

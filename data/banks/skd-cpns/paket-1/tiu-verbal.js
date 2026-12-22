@@ -1,0 +1,525 @@
+/**
+ * Paket 1 — TIU Bagian 1: Kemampuan Verbal (12 Soal, No. 31–42)
+ * Standar KepmenPANRB No. 674 Tahun 2026:
+ * Subtopik: Penalaran Induktif (4: Generalisasi, Kausalitas, Analogi Fungsional, Prediksi Tren),
+ *           Silogisme (4), Penalaran Analitis (4).
+ */
+
+export const TIU_VERBAL_QUESTIONS = [
+  {
+    question_no: 31,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'mudah',
+    stem: 'Data pemantauan layanan publik di tiga kabupaten menunjukkan pola berikut:\n- Setelah Kabupaten A mengintegrasikan loket perizinan satu pintu dan sistem antrean digital, rata-rata waktu tunggu turun 35% serta indeks kepuasan warga naik 12 poin.\n- Setelah Kabupaten B menerapkan sistem antrean digital dan integrasi loket serupa, waktu tunggu turun 28% serta indeks kepuasan naik 10 poin.\n- Di Kabupaten C, langkah integrasi loket dan antrean digital yang sama menurunkan waktu tunggu 32% serta menaikkan kepuasan warga 11 poin.\n\nSimpulan generalisasi induktif yang paling berpeluang benar adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Seluruh kabupaten di Indonesia dipastikan tidak akan menerima pengaduan warga lagi setelah memakai antrean digital.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Kenaikan indeks kepuasan warga hanya ditentukan oleh perangkat lunak antrean tanpa peran sikap ramah petugas loket.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Integrasi loket satu pintu dan digitalisasi antrean cenderung berkontribusi positif dalam mempercepat layanan sekaligus meningkatkan kepuasan masyarakat di unit layanan sejenis.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'D',
+        text: 'Kabupaten A memiliki anggaran belanja teknologi informasi yang paling besar dibandingkan Kabupaten B maupun Kabupaten C.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Sistem antrean manual harus langsung dilarang di seluruh kantor pemerintahan termasuk wilayah yang belum memiliki jaringan listrik maupun internet.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'C',
+    explanation:
+      'Penalaran induktif jenis generalisasi merangkum kecenderungan umum yang paling berpeluang benar dari sejumlah sampel pengamatan khusus tanpa klaim mutlak ("seluruh pasti tidak ada keluhan", A) atau asumsi di luar data (B, D, E).',
+  },
+  {
+    question_no: 32,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'sedang',
+    stem: 'Berdasarkan catatan pengamatan lima tahun terakhir di daerah aliran sungai (DAS) hulu:\n1) Setiap musim kemarau panjang disertai penurunan tutupan vegetasi lereng bukit, debit air baku instalasi pengolahan air menurun tajam pada bulan September–Oktober.\n2) Ketika hujan lebat awal turun di lereng yang gundul tersebut, tingkat kekeruhan air sungai langsung melonjak sehingga biaya bahan kimia penjernih meningkat.\n3) Tahun ini tercatat alih fungsi lahan vegetasi di lereng hulu meluas sejak awal tahun dan kemarau berlangsung lebih panjang dari rata-rata.\n\nPenjelasan sebab-akibat induktif yang paling berpeluang benar tahun ini adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Instalasi pengolahan air berpotensi mengalami penyusutan debit air baku pada puncak kemarau serta lonjakan biaya penjernihan akibat kekeruhan saat hujan awal tiba.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'B',
+        text: 'Kenaikan biaya operasional instalasi pengolahan air disebabkan oleh kesalahan petugas laboratorium menakar bahan penjernih.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Seluruh penduduk di bagian hilir dipastikan akan menghentikan pemakaian air bersih dari perusahaan daerah selama lima tahun ke depan.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Curah hujan tinggi pada musim penghujan tidak memiliki kaitan apa pun dengan tingkat kekeruhan air sungai apabila tanggul hilir dicor beton.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Kekeruhan air sungai tahun ini pasti sepenuhnya berasal dari limbah industri tekstil di kawasan perkotaan hilir.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'A',
+    explanation:
+      'Penalaran induktif kausalitas mengaitkan kondisi pemicu aktual (penurunan tutupan vegetasi + kemarau panjang) dengan rangkaian akibat yang berulang secara historis (penurunan debit dan kekeruhan saat hujan awal) dalam bentuk perkiraan paling beralasan (opsi A).',
+  },
+  {
+    question_no: 33,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'sedang',
+    stem: 'Cermati paragraf penalaran berikut:\n"Sebuah tim pelayanan publik yang beranggotakan pegawai berkeahlian teknis tinggi tetapi tidak memiliki alur koordinasi serta standar serah terima kerja yang jelas ibarat sebuah kelompok pemusik virtuoso yang memainkan instrumen masing-masing tanpa partitur bersama maupun dirigen; meskipun tiap individu mahir, sajian akhirnya tetap terdengar tidak selaras."\n\nBerdasarkan penalaran analogi induktif tersebut, prinsip pembenahan yang paling tepat diterapkan dalam organisasi adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Membatasi perekrutan pegawai baru yang berprestasi tinggi agar tidak muncul persaingan antaranggota tim.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Mengharuskan seluruh anggota tim memiliki latar belakang pendidikan yang identik supaya tidak memerlukan panduan alur kerja.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Menggantikan seluruh pegawai teknis dengan tenaga administratif karena koordinasi hanya membutuhkan kemampuan pengarsipan surat.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Menyerahkan seluruh keputusan kerja harian kepada satu orang pemimpin tanpa melibatkan keahlian teknis anggota tim lainnya.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Peningkatan kinerja kolektif organisasi tidak cukup bertumpu pada kecakapan individu semata, melainkan menuntut kejelasan sistem koordinasi dan sinkronisasi antarperan.',
+        svg: null,
+        score: 5,
+      },
+    ],
+    correct_key: 'E',
+    explanation:
+      'Analogi induktif membandingkan dua sistem yang memiliki keserupaan prinsip kerja (orkestra vs tim organisasi): keahlian individu tanpa dirigen/partitur bersama gagal menghasilkan harmoni, sebagaimana pegawai ahli tanpa alur koordinasi gagal menghasilkan kinerja organisasi padu (opsi E).',
+  },
+  {
+    question_no: 34,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Induktif',
+    difficulty: 'sulit',
+    stem: 'Audit internal terhadap jadwal pelaksanaan proyek fisik pemerintah daerah selama tiga tahun anggaran terakhir menemukan tren yang konsisten:\n- Tahun I: Penetapan dokumen revisi rencana kerja baru rampung akhir September; 65% paket pengadaan menumpuk di triwulan IV dan 4 proyek melewati batas kontrak.\n- Tahun II: Dokumen revisi disahkan awal Oktober; 72% pengadaan baru dikontrakkan pada triwulan IV dan 6 proyek terkena denda keterlambatan.\n- Tahun III: Pengesahan revisi selesai pertengahan Juni; pengadaan terdistribusi merata sejak triwulan III dan seluruh proyek rampung tepat waktu.\n\nPada tahun anggaran berjalan, pengesahan dokumen revisi kembali tertunda hingga pekan pertama Oktober. Perkiraan yang paling berpeluang terjadi menurut penalaran induktif adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Seluruh paket pengadaan fisik tahun berjalan pasti selesai lebih cepat dibandingkan capaian Tahun III meskipun dimulai pada bulan Oktober.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Pemerintah pusat pasti akan membekukan seluruh anggaran belanja modal daerah tersebut selama dua tahun anggaran berikutnya.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Keterlambatan proyek fisik di Tahun I dan II sama sekali tidak berhubungan dengan waktu pengesahan dokumen revisi rencana kerja.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Penumpukan beban pengadaan pada triwulan IV dan risiko keterlambatan penyelesaian kontrak proyek kemungkinan besar kembali meningkat pada tahun ini.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'E',
+        text: 'Semua penyedia jasa konstruksi di daerah akan mengundurkan diri dari proses lelang mulai awal triwulan IV tahun berjalan.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'D',
+    explanation:
+      'Tren historis memperlihatkan korelasi kuat antara keterlambatan pengesahan revisi hingga akhir September/Oktober (Tahun I & II) dengan penumpukan proyek triwulan IV dan keterlambatan, sedangkan percepatan di Tahun III mencegahnya. Karena tahun ini kembali disahkan Oktober, perkiraan probabilistik paling kuat ada pada opsi D.',
+  },
+  {
+    question_no: 35,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'mudah',
+    stem: 'Cermati dua pernyataan berikut:\n1) Jika seorang pelamar lulus seleksi administrasi dan hadir mengikuti ujian SKD sesuai jadwal, maka ia berhak memperoleh sertifikat nilai CAT resmi.\n2) Damar hadir mengikuti ujian SKD sesuai jadwal, tetapi ia tidak berhak memperoleh sertifikat nilai CAT resmi.\n\nSimpulan yang sah berdasarkan pernyataan di atas adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Damar lulus seleksi administrasi, tetapi sertifikat nilai CAT miliknya mengalami kesalahan cetak.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Damar tidak lulus seleksi administrasi.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'C',
+        text: 'Damar tidak hadir mengikuti ujian SKD sesuai jadwal.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Damar lulus seleksi administrasi sehingga seharusnya berhak memperoleh sertifikat nilai CAT.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Semua pelamar yang hadir mengikuti ujian SKD sesuai jadwal pasti lulus seleksi administrasi.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'B',
+    explanation:
+      'Misalkan A = lulus administrasi, B = hadir ujian sesuai jadwal, C = berhak memperoleh sertifikat. Premis 1: (A ∧ B) → C. Premis 2: B ∧ ¬C. Dengan Modus Tollens atas ¬C, diperoleh ¬(A ∧ B) ≡ (¬A ∨ ¬B). Karena B bernilai benar, maka wajib ¬A, yaitu Damar tidak lulus seleksi administrasi.',
+  },
+  {
+    question_no: 36,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sedang',
+    stem: 'Perhatikan pernyataan berikut:\n1) Semua analis data yang tersertifikasi mampu menyusun visualisasi informasi publik.\n2) Sebagian pegawai Direktorat Perencanaan adalah analis data yang tersertifikasi.\n\nSimpulan deduktif yang pasti benar adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Semua pegawai Direktorat Perencanaan mampu menyusun visualisasi informasi publik.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Semua orang yang mampu menyusun visualisasi informasi publik adalah analis data tersertifikasi.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Sebagian pegawai Direktorat Perencanaan pasti tidak mampu menyusun visualisasi informasi publik.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Semua analis data yang tersertifikasi bertugas di Direktorat Perencanaan.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Sebagian pegawai Direktorat Perencanaan mampu menyusun visualisasi informasi publik.',
+        svg: null,
+        score: 5,
+      },
+    ],
+    correct_key: 'E',
+    explanation:
+      'Dari ∀x (S(x) → V(x)) dan ∃x (P(x) ∧ S(x)), dapat disimpulkan secara deduktif ∃x (P(x) ∧ V(x)), yaitu sebagian pegawai Direktorat Perencanaan mampu menyusun visualisasi informasi publik. Opsi C salah secara logika formal karena kuantor "sebagian" bermakna eksistensial (minimal satu) dan tidak menjamin ada sebagian lain yang tidak mampu.',
+  },
+  {
+    question_no: 37,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sedang',
+    stem: 'Cermati tiga premis berikut:\n1) Pada hari Senin, semua peserta diklat pasti mengenakan kemeja putih atau mengenakan jaket almamater instansi.\n2) Setiap peserta diklat yang mengenakan kemeja putih pada hari Senin wajib berkumpul di aula utama sebelum pukul 08.00.\n3) Pada hari Senin, Bima yang berstatus peserta diklat tidak mengenakan jaket almamater instansi.\n\nSimpulan yang paling tepat adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Pada hari Senin, Bima wajib berkumpul di aula utama sebelum pukul 08.00.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'B',
+        text: 'Pada hari Senin, Bima tidak diwajibkan mengenakan kemeja putih maupun jaket almamater.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Semua peserta diklat yang berkumpul di aula utama sebelum pukul 08.00 tidak mengenakan jaket almamater.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Pada hari Senin, Bima boleh memilih tidak berkumpul di aula utama sebelum pukul 08.00.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Sebagian peserta diklat yang mengenakan jaket almamater juga wajib berkumpul di aula utama sebelum pukul 08.00.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'A',
+    explanation:
+      'Karena Bima peserta diklat pada hari Senin dan tidak mengenakan jaket almamater (Premis 3), maka berdasarkan Premis 1 ia pasti mengenakan kemeja putih (silogisme disjungtif). Selanjutnya menurut Premis 2, karena mengenakan kemeja putih pada hari Senin, Bima wajib berkumpul di aula utama sebelum pukul 08.00.',
+  },
+  {
+    question_no: 38,
+    subtest: 'TIU',
+    subtopic: 'Silogisme',
+    difficulty: 'sulit',
+    stem: 'Diketahui tiga pernyataan berikut:\n1) Jika anggaran pengadaan disetujui dan penyedia lulus evaluasi teknis, maka kontrak kerja ditandatangani bulan ini.\n2) Jika kontrak kerja ditandatangani bulan ini, maka renovasi ruang pelayanan dimulai sebelum akhir triwulan.\n3) Renovasi ruang pelayanan tidak dimulai sebelum akhir triwulan.\n\nSimpulan yang sah dari ketiga pernyataan tersebut adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Anggaran pengadaan tidak disetujui dan penyedia tidak lulus evaluasi teknis.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Jika anggaran pengadaan disetujui, maka penyedia pasti lulus evaluasi teknis.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Anggaran pengadaan tidak disetujui atau penyedia tidak lulus evaluasi teknis.',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'D',
+        text: 'Kontrak kerja tetap ditandatangani bulan ini meskipun renovasi ruang pelayanan tertunda.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Penyedia dinyatakan tidak lulus evaluasi teknis karena anggaran pengadaan sudah disetujui.',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'C',
+    explanation:
+      'Dari rantai implikasi (A ∧ L) → K dan K → R, bersama Premis 3 (¬R), diperoleh ¬K melalui Modus Tollens, lalu ¬(A ∧ L). Menurut hukum De Morgan, ¬(A ∧ L) ekuivalen dengan (¬A ∨ ¬L): anggaran pengadaan tidak disetujui atau penyedia tidak lulus evaluasi teknis (opsi C). Opsi A terlalu kuat karena "tidak keduanya benar" tidak menuntut "keduanya sekaligus salah".',
+  },
+  {
+    question_no: 39,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'mudah',
+    stem: 'Lima peserta seleksi akhir (Andi, Bima, Citra, Dira, dan Eka) memperoleh nilai total yang berbeda satu sama lain, diurutkan dari peringkat ke-1 (tertinggi) sampai ke-5 (terendah) dengan ketentuan:\n- Nilai Bima lebih tinggi daripada Citra, tetapi lebih rendah daripada Andi.\n- Peringkat Dira tepat satu tingkat di bawah Eka.\n- Citra tidak menempati peringkat terendah.\n\nPeserta yang menempati peringkat keempat adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Andi',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Bima',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Citra',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Eka',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'E',
+        text: 'Dira',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'D',
+    explanation:
+      'Urutan skor: Andi > Bima > Citra, sehingga di atas Citra minimal ada 2 orang (Citra maksimal peringkat 3 atau 4). Karena Citra bukan peringkat 5, dan Eka harus tepat di atas Dira (dua kursi bersebelahan), satu-satunya susunan sah adalah 1: Andi, 2: Bima, 3: Citra, 4: Eka, 5: Dira. Peringkat keempat adalah Eka.',
+  },
+  {
+    question_no: 40,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'sedang',
+    stem: 'Enam anggota panitia (Fajar, Gita, Hadi, Intan, Jaka, dan Kiki) duduk melingkari meja bundar berkapasitas 6 kursi berjarak sama dengan posisi menghadap ke pusat meja:\n- Fajar duduk tepat berhadapan dengan Gita.\n- Hadi duduk tepat bersebelahan di sebelah kanan Fajar (dari sudut pandang Fajar menghadap pusat meja).\n- Intan duduk tepat bersebelahan di sebelah kiri Gita (dari sudut pandang Gita menghadap pusat meja).\n- Jaka tidak duduk bersebelahan dengan Gita.\n\nAnggota panitia yang duduk tepat berhadapan dengan Jaka adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Hadi',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Intan',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'C',
+        text: 'Kiki',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Fajar',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Gita',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'B',
+    explanation:
+      'Misalkan kursi bernomor 0–5 searah jarum jam dan Fajar di 0, maka Gita yang berhadapan duduk di 3. Dari sudut pandang menghadap pusat meja, sebelah kanan Fajar (0) adalah kursi 5 (Hadi), dan sebelah kiri Gita (3) adalah kursi 4 (Intan). Tersisa kursi 1 dan kursi 2. Karena Jaka tidak bersebelahan dengan Gita (kursi 3), maka Jaka wajib duduk di kursi 1 dan Kiki di kursi 2. Kursi 1 (Jaka) berhadapan langsung dengan kursi 4 (Intan).',
+  },
+  {
+    question_no: 41,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'sedang',
+    stem: 'Sebuah balai pelatihan menjadwalkan lima agenda kerja berbeda (Audit, Bimtek, Evaluasi, Konsolidasi, dan Sosialisasi) pada hari Senin sampai Jumat dalam satu pekan kerja (satu agenda per hari) dengan syarat:\n- Evaluasi dilaksanakan tepat satu hari sebelum Konsolidasi.\n- Bimtek dilaksanakan sebelum Audit, tetapi tidak boleh pada hari Senin.\n- Sosialisasi dilaksanakan pada hari Rabu.\n\nAgenda yang dilaksanakan pada hari Kamis adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Bimtek',
+        svg: null,
+        score: 5,
+      },
+      {
+        key: 'B',
+        text: 'Audit',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Evaluasi',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Konsolidasi',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Sosialisasi',
+        svg: null,
+        score: 0,
+      },
+    ],
+    correct_key: 'A',
+    explanation:
+      'Sosialisasi sudah pasti pada hari Rabu (hari ke-3). Pasangan berurutan (Evaluasi, Konsolidasi) hanya bisa menempati Senin–Selasa atau Kamis–Jumat. Jika (Evaluasi, Konsolidasi) di Kamis–Jumat, maka Senin–Selasa diisi Bimtek dan Audit yang memaksa Bimtek jatuh di Senin (melanggar aturan). Maka (Evaluasi, Konsolidasi) wajib di Senin–Selasa, dan Kamis–Jumat ditempati Bimtek lalu Audit. Agenda hari Kamis adalah Bimtek.',
+  },
+  {
+    question_no: 42,
+    subtest: 'TIU',
+    subtopic: 'Penalaran Analitis',
+    difficulty: 'sulit',
+    stem: 'Dari enam kandidat pegawai (Laras, Mita, Nanda, Oki, Putra, dan Qori) akan dibentuk tim satuan tugas beranggotakan tepat 4 orang berdasarkan ketentuan:\n- Jika Laras dipilih ke dalam tim, maka Mita harus dipilih pula.\n- Nanda dan Oki tidak dapat terpilih secara bersamaan dalam satu tim.\n- Jika Putra tidak dipilih, maka Qori harus dipilih.\n- Oki dipastikan masuk ke dalam anggota tim terpilih.\n\nPernyataan yang PASTI benar mengenai komposisi tim satuan tugas tersebut adalah ....',
+    media_svg: null,
+    options: [
+      {
+        key: 'A',
+        text: 'Nanda terpilih masuk tim apabila Putra tidak dipilih.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'B',
+        text: 'Laras selalu terpilih dalam setiap kemungkinan susunan tim.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'C',
+        text: 'Putra dan Qori harus selalu dipilih secara bersamaan.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'D',
+        text: 'Jika Laras dipilih, maka Putra tidak mungkin ikut terpilih.',
+        svg: null,
+        score: 0,
+      },
+      {
+        key: 'E',
+        text: 'Mita pasti terpilih masuk dalam susunan tim tersebut.',
+        svg: null,
+        score: 5,
+      },
+    ],
+    correct_key: 'E',
+    explanation:
+      'Karena Oki pasti masuk tim dan Nanda tidak bisa bersama Oki, maka Nanda otomatis gugur. Empat kandidat tersisa {Laras, Mita, Putra, Qori} mengisi 3 kursi kosong tersisa. Andaikan Mita tidak dipilih, ketiga orang lainnya (Laras, Putra, Qori) wajib terpilih semua; namun jika Laras terpilih, Mita wajib terpilih juga (kontradiksi). Maka seluruh 3 susunan sah ({M,O,P,Q}, {L,M,O,Q}, {L,M,O,P}) pasti memuat Mita.',
+  },
+];
